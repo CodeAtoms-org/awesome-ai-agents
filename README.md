@@ -31,6 +31,7 @@ This repository is a curated collection of the best AI agents, tools, and resour
 - [Social Media Agent](https://github.com/langchain-ai/Social-Media-Agent) - A human-in-the-loop AI agent for creating and publishing social media content with control and accountability.
 - [ShortGPT](https://github.com/rayventura/shortgpt) - An autonomous content creation agent that automates video editing, script generation, voiceover synthesis, and asset sourcing.
 - [Marketing AI Agent](https://github.com/zachd1234/Marketing-AI-Agents) - A fully autonomous system that writes SEO-optimized blog posts and performs personalized email outreach for backlinks.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 #### Finance Agents
 
